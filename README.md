@@ -2,6 +2,11 @@
 
 ![Agent Guardrail Steroid](assets/hero.svg)
 
+**Catch the leaked key in the prompt before the tool call runs.**
+
+> Proof: prompts and tool calls are checked locally for secrets, PII and injection patterns before execution.
+> **Try it: open `index.html`, paste a risky prompt, read the flags.**
+
 ## Problem
 Agents receive hostile prompts and propose risky tool calls. Without a check before execution, a leaked key, a customer's card number or an `rm -rf` can sail straight through.
 
